@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "341229891912",
+    "project_id": "trustlocker-da503",
+    "storage_bucket": "trustlocker-da503.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341229891912:android:298eff7e70f3732a58c37d",
+        "android_client_info": {
+          "package_name": "com.example.trust_locker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "341229891912-qugebqrmafr02sj8dvsemcma0ki5av03.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.trust_locker",
+            "certificate_hash": "ab10b3c5627645a3339a9cfe87f0865b4532bde0"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC53t_hHKcZ1QZ3ggcFRl6GtkKJZvjQfLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
