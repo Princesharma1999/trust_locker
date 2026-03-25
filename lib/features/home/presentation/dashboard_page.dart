@@ -150,7 +150,7 @@ class _DashboardPageState extends State<DashboardPage> {
                             children: [
                               Icon(Icons.lock_outline, size: 14, color: Colors.greenAccent.shade100),
                               const SizedBox(width: 6),
-                              Text('Encryption Active ',
+                              Text('Encryption Active',
                                   style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 12)),
                             ],
                           ),
